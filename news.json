@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-26-app-celular",
+      "date": "2026-12-26",
+      "title": "¡Ya está la app de AntraxCraft para tu celular!",
+      "body": "Instálala gratis desde bit.ly/APP-AntraxCraft y lleva el servidor en tu bolsillo.\n\nChatea con tus amigos, mira quién está conectado, juega minijuegos, junta trofeos y reclama premios que se canjean dentro del servidor. Con tu racha diaria, cada día que entres suma.\n\nDentro del juego escribe /celular para usar tu celular de Minecraft.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/refs/heads/news-images/Captura%20APP%20AntraxCraft.jpg"
+      ]
+    },
+    {
       "id": "2026-11-15-temporada-1-calendario",
       "date": "2026-12-01",
       "title": "¡Llega la Temporada 1!",
