@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-app-0-34",
+      "date": "2026-12-29",
+      "title": "App del celular 0.34: batallas de cartas renovadas",
+      "body": "Las Cartas de Antrax estrenan mesa: cada jugada se anima, sabes qué pasará antes de atacar y tu base tiene un poder propio.\n\nLlegan 30 cartas de equipo, terreno y trampa, y las 180 cartas tienen dibujo nuevo. Al entrar en Cartas recibes 10 de regalo.\n\nAdemás, ya puedes borrar los avisos de la app. Pulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": []
+    },
+    {
       "id": "2026-12-29-launcher-0-9-0",
       "date": "2026-12-29",
       "title": "Launcher 0.9.0: pantalla renovada",
@@ -29,7 +36,7 @@
       "title": "¡Llega la Temporada 1!",
       "body": "Presentamos el calendario de nuestra primera temporada, del 1 de diciembre de 2026 al 15 de enero de 2027.\n\nEntre los mejores premios: peluches únicos, perfectos para empezar tu colección. ¡No te lo pierdas!",
       "images": [
-          "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/refs/heads/news-images/Peluches_de_temporada_1.png"
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/refs/heads/news-images/Peluches_de_temporada_1.png"
       ]
     }
   ]
