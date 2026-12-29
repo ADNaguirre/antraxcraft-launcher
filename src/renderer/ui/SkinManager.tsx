@@ -149,22 +149,22 @@ export default function SkinManager({ onClose }: { onClose: () => void }) {
                   <div>
                     <p className="hint current-label">Tu skin en Minecraft ahora mismo</p>
                     <div className="actions">
-                      <button className="mini-btn" onClick={saveLive} disabled={busy || liveSaved}>{liveSaved ? 'Guardada ✓' : 'Guardar en mi biblioteca'}</button>
-                      <button className="mini-btn" onClick={() => download(live.dataUrl, 'mi-skin-actual')} disabled={busy}>Descargar a mi PC</button>
+                      <button className="btn" onClick={saveLive} disabled={busy || liveSaved}>{liveSaved ? 'Guardada ✓' : 'Guardar en mi biblioteca'}</button>
+                      <button className="btn" onClick={() => download(live.dataUrl, 'mi-skin-actual')} disabled={busy}>Descargar a mi PC</button>
                     </div>
                   </div>
                 </>
               )}
             </div>
             <div className="actions">
-              <button className="mini-btn" onClick={() => fileInput.current?.click()} disabled={busy}>Subir imagen (PNG)</button>
+              <button className="btn" onClick={() => fileInput.current?.click()} disabled={busy}>Subir imagen (PNG)</button>
             </div>
             <input ref={fileInput} type="file" accept="image/png" hidden
               onChange={(e) => { const f = e.target.files?.[0]; if (f) void addFile(f); e.target.value = ''; }} />
             <div className="actions">
-              <button className="wood-btn skin-apply" onClick={apply} disabled={busy || !current}>Aplicar skin</button>
+              <button className="btn-primary skin-apply" onClick={apply} disabled={busy || !current}>Aplicar skin</button>
               {!(typeof live === 'object' && current && live.dataUrl === current.dataUrl) && (
-                <button className="mini-btn" onClick={() => current && download(current.dataUrl, current.name)} disabled={busy || !current}>Descargar a mi PC</button>
+                <button className="btn" onClick={() => current && download(current.dataUrl, current.name)} disabled={busy || !current}>Descargar a mi PC</button>
               )}
             </div>
             {notice && <p className="hint skin-notice">{notice}</p>}
@@ -185,7 +185,7 @@ export default function SkinManager({ onClose }: { onClose: () => void }) {
 
         <div className="modal-row">
           <span />
-          <button className="mini-btn" onClick={onClose}>Cerrar</button>
+          <button className="btn" onClick={onClose}>Cerrar</button>
         </div>
       </div>
     </div>
