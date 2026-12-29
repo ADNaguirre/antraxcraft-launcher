@@ -1,0 +1,79 @@
+{
+  "name": "antraxcraft-launcher",
+  "version": "0.7.7",
+  "private": true,
+  "description": "Launcher oficial de AntraxCraft para Windows",
+  "author": "AntraxCraft",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "typecheck": "tsc --noEmit",
+    "release:win": "npm run build && electron-builder --win nsis --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11",
+    "eml-lib": "^2.0.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^36.9.5",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^4.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "build": {
+    "appId": "com.antraxcraft.launcher",
+    "productName": "AntraxCraft Launcher",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AntraxCraft Launcher"
+    },
+    "extraResources": [
+      {
+        "from": "resources",
+        "to": "bundled"
+      }
+    ],
+    "artifactName": "AntraxCraft-Launcher-Setup-${version}.${ext}",
+    "publish": {
+      "provider": "github",
+      "owner": "ADNaguirre",
+      "repo": "antraxcraft-launcher",
+      "releaseType": "release"
+    }
+  },
+  "allowScripts": {
+    "electron@36.9.5": true,
+    "esbuild@0.25.12": true,
+    "electron-winstaller@5.4.0": true
+  }
+}
