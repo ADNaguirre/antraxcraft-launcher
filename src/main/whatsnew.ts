@@ -6,6 +6,16 @@ export interface ReleaseNote { version: string; title: string; items: string[] }
 
 export const RELEASE_NOTES: ReleaseNote[] = [
   {
+    version: '0.9.0',
+    title: 'Pantalla renovada',
+    items: [
+      'Botones nuevos: lisos, con iconos y sin las rayitas ni los marcos de piedra.',
+      'Ya no se empalma nada: el aviso debajo de JUGAR, las noticias, los datos de la versión y los botones tienen cada uno su lugar, también con la ventana pequeña.',
+      'Discord y «App del celular» ahora están juntos, abajo a la derecha.',
+      'Noticias, Ajustes, Skins y Novedades estrenan el mismo diseño, con letra más fácil de leer.'
+    ]
+  },
+  {
     version: '0.8.0',
     title: 'Retoques visuales y app del celular',
     items: [

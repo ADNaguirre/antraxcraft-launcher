@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import SkinManager from './SkinManager';
 import NewsPanel from './NewsPanel';
+import Icon from './Icon';
 
 type Status = {stage: string; message: string; gameVersion: string; loader: string; java: string; loggedIn: boolean; playerName: string | null; launcherVersion: string; server: string};
 type ServerStatus = {online: boolean; players?: number; max?: number; latencyMs?: number; sample?: string[]};
@@ -181,7 +182,7 @@ export default function App() {
         <div className="banner" role="status">
           {update.state === 'downloading'
             ? <span>Descargando actualización{update.version ? ` ${update.version}` : ''}… {update.percent ?? 0}%</span>
-            : <><span>Nueva versión {update.version} lista</span><button className="mini-btn" onClick={installUpdate}>Actualizar ahora</button></>}
+            : <><span>Nueva versión {update.version} lista</span><button className="btn" onClick={installUpdate}>Actualizar ahora</button></>}
         </div>
       )}
 
@@ -202,13 +203,15 @@ export default function App() {
           </div>
         )}
       </div>
-      <button className="mini-btn settings-btn" onClick={openSettings}><span aria-hidden="true">⚙</span> Ajustes</button>
-      {loggedIn && <button className="mini-btn skins-btn" onClick={() => setShowSkins(true)}>Skins</button>}
+      <div className="top-actions">
+        {loggedIn && <button className="btn" onClick={() => setShowSkins(true)}><Icon name="skin" />Skins</button>}
+        <button className="btn" onClick={openSettings}><Icon name="settings" />Ajustes</button>
+      </div>
 
       <section className="center">
         {loggedIn
-          ? <button className="wood-btn" onClick={play} disabled={busy}>{busy ? 'Preparando…' : 'Jugar'}</button>
-          : <button className="wood-btn" onClick={login} disabled={busy}>{busy ? 'Conectando…' : 'Iniciar sesión'}</button>}
+          ? <button className="btn-primary play-btn" onClick={play} disabled={busy}>{!busy && <Icon name="play" />}{busy ? 'Preparando…' : 'JUGAR'}</button>
+          : <button className="btn-primary play-btn" onClick={login} disabled={busy}>{busy ? 'Conectando…' : 'Iniciar sesión'}</button>}
 
         <div className="account">
           {loggedIn
@@ -219,23 +222,30 @@ export default function App() {
         <div className="plaque" role="status" aria-live="polite">{notice}</div>
         {progress?.stage === 'error' && (
           <div className="fix-row">
-            {progress.action === 'repair' && <button className="mini-btn" onClick={repair} disabled={busy}>Reparar</button>}
-            {progress.action === 'settings' && <button className="mini-btn" onClick={openSettings}>Abrir Ajustes</button>}
-            {progress.action === 'report' && <button className="mini-btn" onClick={copyReport}>{reportCopied ? 'Informe copiado ✓' : 'Copiar informe'}</button>}
+            {progress.action === 'repair' && <button className="btn" onClick={repair} disabled={busy}>Reparar</button>}
+            {progress.action === 'settings' && <button className="btn" onClick={openSettings}>Abrir Ajustes</button>}
+            {progress.action === 'report' && <button className="btn" onClick={copyReport}>{reportCopied ? 'Informe copiado ✓' : 'Copiar informe'}</button>}
             <button className="link" onClick={() => window.antrax.openLogs()}>Ver registro</button>
           </div>
         )}
         {percent !== undefined && <div className="track-wrap"><div className="track"><div style={{ width: `${percent}%` }} /></div><span className="track-pct">{Math.round(percent)}%</span></div>}
       </section>
 
-      <button className="mini-btn app-btn" title="Abrir la app de AntraxCraft para el celular" onClick={() => window.antrax.openApp()}><span aria-hidden="true">📱</span> App del celular</button>
-      <button className="discord" aria-label="Discord de AntraxCraft" title="Discord" onClick={() => window.antrax.openDiscord()} />
-
-      <footer className="meta">
-        AntraxCraft Launcher v{status?.launcherVersion ?? ''} · Minecraft {status?.gameVersion ?? ''} · {status?.loader ?? ''} · {status?.server ?? ''}
-        {UPDATE_TEXT[update.state] && <> · <span title={update.detail}>{UPDATE_TEXT[update.state]}</span></>}
-        {(update.state === 'uptodate' || update.state === 'error') && <button className="link meta-link" onClick={() => window.antrax.checkUpdate()}>Buscar ahora</button>}
-      </footer>
+      {/* Una sola fila: los datos ceden espacio a los botones y nunca quedan debajo de ellos. */}
+      <div className="bottom-bar">
+        <footer className="meta">
+          <div>AntraxCraft Launcher v{status?.launcherVersion ?? ''} · Minecraft {status?.gameVersion ?? ''} · {status?.loader ?? ''}</div>
+          <div>
+            {status?.server ?? ''}
+            {UPDATE_TEXT[update.state] && <> · <span title={update.detail}>{UPDATE_TEXT[update.state]}</span></>}
+            {(update.state === 'uptodate' || update.state === 'error') && <button className="link meta-link" onClick={() => window.antrax.checkUpdate()}>Buscar ahora</button>}
+          </div>
+        </footer>
+        <div className="bottom-actions">
+          <button className="btn" title="Abrir la app de AntraxCraft para el celular" onClick={() => window.antrax.openApp()}><Icon name="phone" />App del celular</button>
+          <button className="btn discord-btn" title="Discord de AntraxCraft" onClick={() => window.antrax.openDiscord()}><Icon name="discord" />Discord</button>
+        </div>
+      </div>
 
       {whatsNew && (
         <div className="backdrop" onClick={closeWhatsNew}>
@@ -250,7 +260,7 @@ export default function App() {
             ))}
             <div className="modal-row">
               <span />
-              <button className="mini-btn" onClick={closeWhatsNew} autoFocus>Entendido</button>
+              <button className="btn" onClick={closeWhatsNew} autoFocus>Entendido</button>
             </div>
           </div>
         </div>
@@ -302,13 +312,13 @@ export default function App() {
             <div className="divider" />
             <label>Mantenimiento</label>
             <div className="actions">
-              <button className="mini-btn" onClick={repair} disabled={busy}>Reparar</button>
-              <button className="mini-btn" onClick={copyReport}>{reportCopied ? 'Informe copiado ✓' : 'Copiar informe'}</button>
+              <button className="btn" onClick={repair} disabled={busy}>Reparar</button>
+              <button className="btn" onClick={copyReport}>{reportCopied ? 'Informe copiado ✓' : 'Copiar informe'}</button>
             </div>
             <p className="hint">Reparar quita mods repetidos y revisa AutoModpack si el juego no abre. El informe se pega en Discord para pedir ayuda: no incluye tu sesión.</p>
             <div className="modal-row">
               <span className="saved">{saved ? 'Guardado ✓' : ''}</span>
-              <button className="mini-btn" onClick={() => setShowSettings(false)}>Cerrar</button>
+              <button className="btn" onClick={() => setShowSettings(false)}>Cerrar</button>
             </div>
           </div>
         </div>

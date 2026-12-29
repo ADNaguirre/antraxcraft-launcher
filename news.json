@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-launcher-0-9-0",
+      "date": "2026-12-29",
+      "title": "Launcher 0.9.0: pantalla renovada",
+      "body": "Los botones ahora son lisos, con iconos y sin rayitas, y ya nada se empalma: cada cosa tiene su lugar, también con la ventana pequeña.\n\nSi todavía ves los botones de madera, cierra el launcher y ábrelo de nuevo para actualizarlo.",
+      "images": []
+    },
+    {
       "id": "2026-12-29-app-0-33-1",
       "date": "2026-12-29",
       "title": "App del celular 0.33: batallas de cartas en vivo",
