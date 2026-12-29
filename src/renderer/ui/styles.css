@@ -209,3 +209,67 @@ button:focus-visible{outline:3px solid #ffd38a;outline-offset:4px}
 .lightbox-close{position:absolute;top:-16px;right:-16px;width:32px;height:32px;border-radius:50%;border:0;z-index:3;
   background:#241811;color:#f4e6cf;font-size:14px;cursor:pointer;box-shadow:0 0 0 2px #77746d,0 6px 14px #000000b0}
 .lightbox-close:hover{background:#c0392b}
+
+/* --- v0.8.0: retoques visuales (suaves, sin cambiar el estilo taberna) --- */
+:root{--gold:#ffd38a;--ease:cubic-bezier(.2,.7,.2,1)}
+::selection{background:#d8913fcc;color:#1a0f07}
+
+/* Botones: elevan al pasar el ratón y tienen foco visible */
+.mini-btn{transition:transform .14s var(--ease),filter .14s var(--ease),box-shadow .14s var(--ease)}
+.mini-btn:hover:not(:disabled){filter:brightness(1.12);transform:translateY(-1px)}
+.mini-btn:active:not(:disabled){transform:translateY(1px);filter:brightness(.96)}
+.mini-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.link{transition:color .14s ease}
+
+/* Botón JUGAR: brillo suave de reposo para que invite a pulsar */
+.wood-btn:not(:disabled){animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{
+  0%,100%{box-shadow:0 0 0 4px #9a978f,0 0 0 7px #55534d,0 0 0 9px #22201d,inset 0 2px 0 #ffd6a3b0,inset 0 -5px 12px #5a2a0aa0,0 18px 34px #000000b0,0 0 0 0 #ffb45a00}
+  50%{box-shadow:0 0 0 4px #9a978f,0 0 0 7px #55534d,0 0 0 9px #22201d,inset 0 2px 0 #ffd6a3b0,inset 0 -5px 12px #5a2a0aa0,0 18px 34px #000000b0,0 0 26px 2px #ffb45a55}
+}
+
+/* Estado del servidor: punto verde que respira */
+.dot.on{animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{box-shadow:0 0 5px #5fd35f,0 0 0 2px #00000088}50%{box-shadow:0 0 12px #5fd35f,0 0 0 2px #00000088}}
+
+/* Ventanas: aparecen con un fundido corto */
+.backdrop{animation:fade .16s ease-out;backdrop-filter:blur(3px)}
+.modal{animation:rise .2s var(--ease)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.modal h2{display:flex;align-items:center;gap:10px}
+.modal h2::after{content:'';flex:1;height:2px;background:linear-gradient(90deg,#77746d,transparent)}
+
+/* Selectores y tarjetas */
+.select{transition:box-shadow .14s ease}
+.select:hover,.select:focus-visible{box-shadow:0 0 0 2px var(--gold),inset 0 2px 5px #000000cc;outline:0}
+.skin-card{transition:transform .14s var(--ease),background .14s ease,box-shadow .14s ease}
+.skin-card:hover{transform:translateY(-2px)}
+.news-item{transition:box-shadow .14s ease,background .14s ease}
+.news-item:hover{background:#1a110b88;box-shadow:0 0 0 1px #8a5a28}
+
+/* Barra de progreso con porcentaje y brillo en movimiento */
+.track-wrap{display:flex;align-items:center;gap:12px;width:min(440px,100%)}
+.track-wrap .track{flex:1;width:auto}
+.track-pct{min-width:42px;text-align:right;font-size:14px;font-weight:700;color:var(--gold);text-shadow:0 2px 6px #000}
+.track>div{background:linear-gradient(180deg,#f0a24f,#c9701f);position:relative;overflow:hidden}
+.track>div::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffff55 50%,transparent 70%);transform:translateX(-100%);animation:sheen 1.6s ease-in-out infinite}
+@keyframes sheen{to{transform:translateX(100%)}}
+
+/* Placa de estado un poco más cómoda de leer */
+.plaque{padding:12px 24px;font-size:14.5px;letter-spacing:.2px}
+
+/* Barra superior y barras de desplazamiento */
+.titlebar-btn{transition:background .12s ease}
+.skin-grid::-webkit-scrollbar,.modal::-webkit-scrollbar{width:8px}
+.skin-grid::-webkit-scrollbar-thumb,.modal::-webkit-scrollbar-thumb{background:#8a5a28;border-radius:4px}
+.skin-grid::-webkit-scrollbar-track,.modal::-webkit-scrollbar-track{background:transparent}
+
+/* Botón de la app del celular, junto al de Discord */
+.app-btn{position:absolute;right:214px;bottom:33px;z-index:2}
+@media (max-width:1080px){.app-btn{right:206px}}
+
+@media (prefers-reduced-motion:reduce){
+  .wood-btn:not(:disabled),.dot.on,.track>div::after,.backdrop,.modal{animation:none}
+  .mini-btn,.skin-card{transition:none}
+}

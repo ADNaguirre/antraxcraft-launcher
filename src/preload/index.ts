@@ -6,6 +6,7 @@ contextBridge.exposeInMainWorld('antrax', {
   play: () => ipcRenderer.invoke('launcher:play'),
   logout: () => ipcRenderer.invoke('launcher:logout'),
   openDiscord: () => ipcRenderer.invoke('launcher:open-discord'),
+  openApp: () => ipcRenderer.invoke('launcher:open-app'),
   openLogs: () => ipcRenderer.invoke('launcher:open-logs'),
   getServerStatus: () => ipcRenderer.invoke('launcher:server-status'),
   getSettings: () => ipcRenderer.invoke('launcher:get-settings'),

@@ -8,6 +8,7 @@ export const MINECRAFT_VERSION = '1.21.1';
 export const NEOFORGE_VERSION = '21.1.265';
 export const SERVER_NAME = 'AntraxCraft';
 export const DISCORD_URL = 'https://discord.gg/Znj8DVereC';
+export const APP_URL = 'https://adnaguirre.github.io/antraxcraft-app/'; // app del celular
 
 // --- Comprobaciones antes de jugar ---
 export const CONNECTIVITY_URL = 'https://launchermeta.mojang.com/mc/game/version_manifest_v2.json';

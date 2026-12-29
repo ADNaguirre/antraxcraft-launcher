@@ -20,7 +20,7 @@ import { SkinLibrary, MojangApi, findMinecraftToken, describeAccountKeys, friend
 
 import {
   GAME_ROOT_NAME, MINECRAFT_VERSION, NEOFORGE_VERSION, SERVER_NAME,
-  SERVER_ADDRESS, SERVER_HOST, SERVER_PORT, DISCORD_URL,
+  SERVER_ADDRESS, SERVER_HOST, SERVER_PORT, DISCORD_URL, APP_URL,
   CONNECTIVITY_URL, MIN_FREE_GB_FIRST_INSTALL, MIN_FREE_GB, NEWS_URL
 } from './config';
 
@@ -474,6 +474,11 @@ app.whenReady().then(() => {
 
   ipcMain.handle('launcher:open-discord', async () => {
     await shell.openExternal(DISCORD_URL);
+    return true;
+  });
+
+  ipcMain.handle('launcher:open-app', async () => {
+    await shell.openExternal(APP_URL);
     return true;
   });
 

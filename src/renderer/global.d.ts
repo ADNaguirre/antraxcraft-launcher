@@ -8,6 +8,7 @@ declare global {
       logout: () => Promise<boolean>;
       play: () => Promise<{ok: boolean; message: string}>;
       openDiscord: () => Promise<boolean>;
+      openApp: () => Promise<boolean>;
       openLogs: () => Promise<boolean>;
       getServerStatus: () => Promise<{online: boolean; players?: number; max?: number; version?: string; latencyMs?: number; sample?: string[]}>;
       getSettings: () => Promise<{ramGb: number; windowMode: 'fullscreen' | 'windowed'; performance: 'normal' | 'modest'; presence: boolean; presenceAvailable: boolean; options: number[]; recommendedGb: number; totalGb: number}>;

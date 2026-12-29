@@ -6,6 +6,18 @@ export interface ReleaseNote { version: string; title: string; items: string[] }
 
 export const RELEASE_NOTES: ReleaseNote[] = [
   {
+    version: '0.8.0',
+    title: 'Retoques visuales y app del celular',
+    items: [
+      'Nuevo botón «App del celular» en la pantalla principal: abre la app de AntraxCraft para que la instales en tu teléfono.',
+      'El botón JUGAR tiene un brillo suave y los botones reaccionan mejor al pasar el ratón.',
+      'La barra de descarga ahora muestra el porcentaje y un brillo en movimiento.',
+      'Las ventanas de Ajustes, Skins y Novedades aparecen con una animación corta.',
+      'El indicador del servidor «respira» cuando está en línea, y las noticias se resaltan al pasar el ratón.',
+      'Pequeños ajustes de color, bordes y textos para que todo se lea mejor.'
+    ]
+  },
+  {
     version: '0.7.7',
     title: 'Enlace de Discord corregido',
     items: [

@@ -202,7 +202,7 @@ export default function App() {
           </div>
         )}
       </div>
-      <button className="mini-btn settings-btn" onClick={openSettings}>Ajustes</button>
+      <button className="mini-btn settings-btn" onClick={openSettings}><span aria-hidden="true">⚙</span> Ajustes</button>
       {loggedIn && <button className="mini-btn skins-btn" onClick={() => setShowSkins(true)}>Skins</button>}
 
       <section className="center">
@@ -216,7 +216,7 @@ export default function App() {
             : <span>Necesitas una cuenta Microsoft con Minecraft Java Edition</span>}
         </div>
 
-        <div className="plaque" role="status">{notice}</div>
+        <div className="plaque" role="status" aria-live="polite">{notice}</div>
         {progress?.stage === 'error' && (
           <div className="fix-row">
             {progress.action === 'repair' && <button className="mini-btn" onClick={repair} disabled={busy}>Reparar</button>}
@@ -225,9 +225,10 @@ export default function App() {
             <button className="link" onClick={() => window.antrax.openLogs()}>Ver registro</button>
           </div>
         )}
-        {percent !== undefined && <div className="track"><div style={{ width: `${percent}%` }} /></div>}
+        {percent !== undefined && <div className="track-wrap"><div className="track"><div style={{ width: `${percent}%` }} /></div><span className="track-pct">{Math.round(percent)}%</span></div>}
       </section>
 
+      <button className="mini-btn app-btn" title="Abrir la app de AntraxCraft para el celular" onClick={() => window.antrax.openApp()}><span aria-hidden="true">📱</span> App del celular</button>
       <button className="discord" aria-label="Discord de AntraxCraft" title="Discord" onClick={() => window.antrax.openDiscord()} />
 
       <footer className="meta">
