@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "2026-12-29-app-0-33-1",
+      "date": "2026-12-29",
+      "title": "App del celular 0.33: batallas de cartas en vivo",
+      "body": "Reta a tus contactos en Cartas de Antrax y jueguen en la misma mesa, por turnos de 75 segundos.\n\nLa Defensa de la Taberna ahora tiene 6 mapas, 9 torres y 12 jefes, y al tocar un aviso se abre justo lo que anuncia. Con la 0.33.1, las cartas de Memoria se acomodan al tamaño de tu pantalla.\n\n¿Aún no tienes la app? Pulsa «App del celular» en la pantalla principal del launcher.",
+      "images": []
+    },
+    {
       "id": "2026-12-26-app-celular",
       "date": "2026-12-26",
       "title": "¡Ya está la app de AntraxCraft para tu celular!",
