@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-30-app-0-36",
+      "date": "2026-12-30",
+      "title": "App del celular 0.36: llega Antraxheim",
+      "body": "Hay un minijuego nuevo de supervivencia. Elige qué comer, explora de día, mejora tu refugio y aguanta la noche como guerrero, mago o una mezcla de los dos.\n\nJunta 3 cuernos para invocar a Bjornak, el Oso Runa. Si lo vences, te espera Hrafna, la cuerva de tormenta.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-36.jpg"
+      ]
+    },
+    {
       "id": "2026-12-29-app-0-34",
       "date": "2026-12-29",
       "title": "App del celular 0.34: batallas de cartas renovadas",
