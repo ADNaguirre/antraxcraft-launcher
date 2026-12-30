@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-30-app-0-39",
+      "date": "2026-12-30",
+      "title": "App del celular 0.39: Buzón de premios",
+      "body": "Todos los premios que ganas en la app caen solos en tu Buzón. Para recogerlos, entra al servidor y escribe /canjear, o abre el celular del juego con /celular y toca Buzón de premios.\n\nHay 75 trofeos con premios y 43 logros que dan puntos, y todos los juegos tienen los suyos. Todos empezamos de cero: los trofeos, los puntos, las cartas y los avances de los juegos se reiniciaron.\n\nTambién puedes poner tus juegos favoritos en la pantalla de inicio de la app.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-39.jpg"
+      ]
+    },
+    {
       "id": "2026-12-30-app-0-38",
       "date": "2026-12-30",
       "title": "App del celular 0.38: Caldero de Antrax",
