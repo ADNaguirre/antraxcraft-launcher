@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-30-app-0-37",
+      "date": "2026-12-30",
+      "title": "App del celular 0.37: tu celular, estilo Minecraft",
+      "body": "La app del celular tiene cinco temas de bloques: Pradera, Aldea, Mina, Fortaleza y El End. De un toque cambian el fondo, los íconos, el reloj, la letra y los botones.\n\nEs opcional: entra en Ajustes, Temas, y elige el que más te guste. También puedes cambiar solo los íconos, el reloj o la letra.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-37.jpg"
+      ]
+    },
+    {
       "id": "2026-12-30-app-0-36",
       "date": "2026-12-30",
       "title": "App del celular 0.36: llega Antraxheim",
