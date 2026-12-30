@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-30-app-0-38",
+      "date": "2026-12-30",
+      "title": "App del celular 0.38: Caldero de Antrax",
+      "body": "Hay un juego nuevo. Deja caer cosas de Minecraft y junta dos iguales para hacer una más grande: empieza con semillas y llega hasta el huevo de dragón sin pasar la línea.\n\nTambién mejoramos la pantalla de comida de Antraxheim.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-38.jpg"
+      ]
+    },
+    {
       "id": "2026-12-30-app-0-37",
       "date": "2026-12-30",
       "title": "App del celular 0.37: tu celular, estilo Minecraft",
