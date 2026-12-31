@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-31-app-0-41",
+      "date": "2026-12-31",
+      "title": "App del celular 0.41: El Montacargas",
+      "body": "La mina se derrumba y el elevador sube, pero no todos los que esperan son personas. Cierra la reja antes de que entre un impostor.\n\nSubes por 10 pisos de minerales, del cuarzo y el diamante a la esmeralda. Hay 16 tipos de impostor, tres niveles de susto (también para todas las edades) y 5 trofeos con premios para tu Buzón.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-41.jpg"
+      ]
+    },
+    {
       "id": "2026-12-31-app-0-40",
       "date": "2026-12-31",
       "title": "App del celular 0.40: abre más rápido",
