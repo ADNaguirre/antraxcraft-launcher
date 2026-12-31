@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2026-12-31-app-0-40",
+      "date": "2026-12-31",
+      "title": "App del celular 0.40: abre más rápido",
+      "body": "La app se guarda en tu celular y solo baja lo que cambió, así gasta mucho menos con datos móviles.\n\nLos jefes de las rondas 10, 20 y 30 de Defensa de la Taberna son menos duros, y en Gemas de Antrax los movimientos suben con la dificultad. Además, cada minijuego tiene un icono nuevo.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-40.jpg"
+      ]
+    },
+    {
       "id": "2026-12-30-app-0-39",
       "date": "2026-12-30",
       "title": "App del celular 0.39: Buzón de premios",
