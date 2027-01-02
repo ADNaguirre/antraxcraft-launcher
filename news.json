@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "2027-01-02-app-0-42",
+      "date": "2027-01-02",
+      "title": "App del celular 0.42: La Torre de Antrax",
+      "body": "Un tycoon en 3D. Empieza con una panadería y construye una torre de 12 negocios, contrata gente, lleva visitantes en el elevador y múdate por 5 mundos. Tu torre gana monedas aunque no juegues. Hay 5 trofeos con premios para tu Buzón.\n\nAdemás, la Carrera de Antrax ahora es en 3D, con enemigos, jefes y una tienda, y la Pesca tiene 24 especies, seis lugares y un acuario.\n\nPulsa «App del celular» en la pantalla principal del launcher para abrirla.",
+      "images": [
+        "https://raw.githubusercontent.com/ADNaguirre/antraxcraft-launcher/main/news-images/app-0-42.jpg"
+      ]
+    },
+    {
       "id": "2026-12-31-app-0-41",
       "date": "2026-12-31",
       "title": "App del celular 0.41: El Montacargas",
